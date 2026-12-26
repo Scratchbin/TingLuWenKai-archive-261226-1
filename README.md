@@ -1,3 +1,11 @@
+> [!CAUTION]
+> 
+> This fork repository is to archive *TingLu WenKai* (https://github.com/Euphrosina/TingLuWenKai), a typeface controversial with its usage of open source licensing on glyphs appropriating commercial typeface *Tsanger Jinkai* (tentative translation) (https://tsanger.cn/product/38).
+>
+> 此派生仓库旨在归档汀鹭文楷 (https://github.com/Euphrosina/TingLuWenKai); 该字体存在争议于试图使用开源许可协议但其字形盗用自商业字体仓耳今楷 (https://tsanger.cn/product/38).
+>
+> Original readme text below. / 以下是原介绍文本。
+
 # 汀鹭文楷 · TingLuWenKai
 
 [![version 1.000](https://img.shields.io/badge/version-1.000-2f6f4f?style=flat-square)](./README.md#技术规格) [![SIL OFL 1.1](https://img.shields.io/badge/license-SIL%20OFL%201.1-8f7a66?style=flat-square)](./OFL.txt) [![29,063 glyphs](https://img.shields.io/badge/glyphs-29%2C063-3b6ea5?style=flat-square)](./README.md#它认识多少字) [![29,093 codepoints](https://img.shields.io/badge/codepoints-29%2C093-3b6ea5?style=flat-square)](./README.md#它认识多少字) [![Hangul 11,266](https://img.shields.io/badge/Hangul-11%2C266-2f6f4f?style=flat-square)](./HANGUL-BRANCH.md) [![revised 2.000](https://img.shields.io/badge/revised-2.000-2f6f4f?style=flat-square)](./REVISED.md) [![40,329 codepoints](https://img.shields.io/badge/Hangul%20ed.-40%2C329-3b6ea5?style=flat-square)](./REVISED-HANGUL.md) [![2 static weights](https://img.shields.io/badge/weights-2-8f7a66?style=flat-square)](./README.md#两枚字体的分工) [![UPM 1000](https://img.shields.io/badge/UPM-1000-6b6b6b?style=flat-square)](./README.md#技术规格) [![GitHub stars](https://img.shields.io/github/stars/Euphrosina/TingLuWenKai?style=flat-square)](https://github.com/Euphrosina/TingLuWenKai/stargazers)

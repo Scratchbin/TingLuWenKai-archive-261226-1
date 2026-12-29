@@ -1,6 +1,6 @@
 > [!CAUTION]
 >
-> **NOTICE ON / 提醒于 2026-12-29 16:50+ UTC:**
+> **NOTICE ON / 提醒于 2026-12-29 16:50+ UTC (12-30 00:50+ UTC+8):**
 > 
 > **ORIGINAL REPOSITORY DELETED OR HIDDEN.**  
 > **原存储库已被删除或隐藏。**

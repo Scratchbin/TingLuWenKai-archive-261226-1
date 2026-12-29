@@ -15,7 +15,7 @@
 >
 > ---
 > 
-> (Slightly edited from / 略改自 https://github.com/Des-Magmeta/Font-and-prooF/blob/main/Images/Fake-Open-source/TingLuWenKai/README.md)
+> (Edited from / 改自 https://github.com/Des-Magmeta/Font-and-prooF/blob/main/Images/Fake-Open-source/TingLuWenKai/README.md)
 > 
 > According to some individuals, the sections for [*danmaku*s](https://en.wikipedia.org/wiki/Danmaku_subtitling) and comments of related video(s) have been closed since latest possibly 29 Dec 2026, 00:54 UTC (08:54 UTC+8).
 > 

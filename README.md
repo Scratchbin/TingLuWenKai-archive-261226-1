@@ -7,23 +7,23 @@
 > 
 > Currently it does not seem to be taken down by DMCA, since the page of the original repository shows 404. **A page of DMCA'd repo will show a DMCA notice.** It seems more like that the author has deleted or hidden the original repo.
 > 
-> 目前而言其貌似不是被下架于 DMCA (美国数字千年版权法)。原存储库页面显示 404 错误。**若有仓库被根据 DMCA 而下架，其页面将显示 DMCA 通知。** 情况更像是原库作者删除或隐藏之。
+> 目前而言其貌似不是被下架于 DMCA (美国数字千年版权法)。原存储库页面显示 404 错误。**若有仓库被 DMCA, 其页面将显示 DMCA 通知。** 情况更像是原库作者删除或隐藏之。
 > 
-> Up to last edit here (2026/12/29 17:55 UTC / 12/30 01:55 UTC+8), a DMCA application of Tsanger (仓耳) has not been seen in GitHub's official archiving repo of DMCA applications.
+> Up to last edit here (2026/12/29 18:17 UTC / 12/30 02:17 UTC+8), a DMCA application of Tsanger (仓耳) has not been seen in GitHub's official archiving repo of DMCA applications.
 > 
-> 截至此处最后编辑 (2026/12/29 17:55 UTC / 12/30 01:55 UTC+8), GitHub 官方 DMCA 申请函存档库 (https://github.com/github/dmca/tree/master/2026/12) 未见有仓耳的 DMCA 申请函。
+> 截至此处最后编辑 (2026/12/29 18:17 UTC / 12/30 02:17 UTC+8), GitHub 官方 DMCA 申请函存档库 (https://github.com/github/dmca/tree/master/2026/12) 未见有仓耳的 DMCA 申请函。
 >
 > ---
 > 
 > (Slightly edited from / 略改自 https://github.com/Des-Magmeta/Font-and-prooF/blob/main/Images/Fake-Open-source/TingLuWenKai/README.md)
 > 
-> The sections for danmakus and comments of related video(s) have been closed since 29 Dec 2026, 00:54 (UTC) or earlier.
+> According to some individuals, the sections for [*danmaku*s](https://en.wikipedia.org/wiki/Danmaku_subtitling) and comments of related video(s) have been closed since latest possibly 29 Dec 2026, 00:54 UTC (08:54 UTC+8).
 > 
-> To avoid videos deleted or hidden, not found, we'll take measures to archive videos with several information.
+> To avoid that the related videos being deleted or hidden, we are taking measures to archive videos with related informations, retaining evidence genuinely exists/-ed in this incident.
 > 
-> 据部分网友反馈，自 2026 年 12 月 29 日 08:54 (UTC+8) 起，该项目所涉相关视频弹幕及评论区已被关闭。
+> 据部分人反馈，始于最晚 2026/12/29 08:54 UTC+8 (00:54 UTC), 该项目相关视频的弹幕及评论区已被关闭。
 > 
-> 为了防止涉事视频后续被删除或隐藏，我们将采取存档涉事视频及其相关信息，以此保留事件真实存在的证据。
+> 为防止涉事视频在后续被删除或隐藏，我们将存档涉事视频及其相关信息以保留证据真实存在于此事件。
 > 
 > ---
 > 

@@ -5,9 +5,13 @@
 > ### **ORIGINAL REPOSITORY DELETED OR HIDDEN.**  
 > ### **原存储库已被删除或隐藏。**
 > 
-> Currently it does not seem to be taken down by DMCA, since the page of the original repository shows 404. **A page of DMCA'd repo will show a DMCA notice.** It seems more like that author deleted or hid the original repo.
+> Currently it does not seem to be taken down by DMCA, since the page of the original repository shows 404. **A page of DMCA'd repo will show a DMCA notice.** It seems more like that author has deleted or hidden the original repo.
 > 
 > 目前而言其貌似不是被下架于 DMCA (美国数字千年版权法)。原存储库页面显示 404 错误。**若有仓库被根据 DMCA 而下架，其页面将显示 DMCA 通知。** 情况更像是原库作者删除或隐藏之。
+> 
+> Up to this edit (2026/12/29 17:42 UTC / 12/30 01:42 UTC+8), a DMCA application of Tsanger (仓耳) has not been seen in GitHub's official archiving repo of DMCA applications.
+> 
+> 截至本次编辑 (2026/12/29 17:42 UTC / 12/30 01:42 UTC+8), GitHub 官方 DMCA 申请函存档库 (https://github.com/github/dmca/tree/master/2026/12) 未见有仓耳的 DMCA 申请函。
 > 
 > ---
 > 

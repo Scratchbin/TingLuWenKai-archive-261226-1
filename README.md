@@ -1,4 +1,9 @@
 > [!CAUTION]
+>
+> **NOTICE ON / 提醒于 2026-12-29 16:50+ UTC:**
+> 
+> **ORIGINAL REPOSITORY DELETED OR HIDDEN.**  
+> **原存储库已被删除或隐藏。**
 > 
 > This fork repository is to archive *TingLu WenKai* (https://github.com/Euphrosina/TingLuWenKai), a typeface controversial with its usage of open source licensing on glyphs appropriating commercial typeface *Tsanger Jinkai* (tentative translation) (https://tsanger.cn/product/38).
 >

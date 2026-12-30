@@ -5,6 +5,10 @@
 > This fork repository is to archive *TingLu WenKai* (https://github.com/Euphrosina/TingLuWenKai), a typeface controversial with its usage of open source licensing on glyphs appropriating commercial typeface *Tsanger Jinkai* (tentative translation) (https://tsanger.cn/product/38).
 > 
 > 此派生仓库旨在归档汀鹭文楷 (https://github.com/Euphrosina/TingLuWenKai); 该字体存在争议于试图使用开源许可协议但其字形盗用自商业字体仓耳今楷 (https://tsanger.cn/product/38).
+>
+> You may discover obvious LLM characteristics in this readme text. Euphrosina—the author of the original repo—in the beginning when facing controversy of this series of fonts, seemed also using LLM.
+>
+> 你将发现该自述文本的用词有明显 LLM 痕迹。原库作者 Euphrosina 面对该系列字体的版权争议时起初的抗辩疑似亦有使用 LLM.
 
 > [!NOTE]
 >

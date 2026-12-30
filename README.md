@@ -8,7 +8,7 @@
 >
 > You will discover LLM characteristics conspicuously loud, massively dense in this readme text. Euphrosina—the author of the original repo—in the beginning when facing controversy of this series of fonts, seemed also using LLM contradicting.
 >
-> 你将发现该自述文本的 LLM 痕迹十分抢眼且十分浓厚猛烈。原库作者 Euphrosina 面对该系列字体的版权争议时起初的抗辩疑似亦有使用 LLM.
+> 你将发现该自述文本（或原库的自述文本）LLM 痕迹极为显著、十分浓烈、遍地开花。原库作者 Euphrosina 面对该系列字体的版权争议时起初的抗辩疑似亦有使用 LLM.
 
 > [!NOTE]
 >

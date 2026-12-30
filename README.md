@@ -1,4 +1,12 @@
-> [!CAUTION]
+> [!NOTE]
+> 
+> ## Archive introduction / 归档介绍
+>
+> This fork repository is to archive *TingLu WenKai* (https://github.com/Euphrosina/TingLuWenKai), a typeface controversial with its usage of open source licensing on glyphs appropriating commercial typeface *Tsanger Jinkai* (tentative translation) (https://tsanger.cn/product/38).
+> 
+> 此派生仓库旨在归档汀鹭文楷 (https://github.com/Euphrosina/TingLuWenKai); 该字体存在争议于试图使用开源许可协议但其字形盗用自商业字体仓耳今楷 (https://tsanger.cn/product/38).
+
+> [!NOTE]
 >
 > ## NOTICE 2 / 第二项提醒
 >
@@ -7,7 +15,8 @@
 > **Introduction video of original repo found hidden on latest possibly 2026-12-30 08:11 UTC (16:11 UTC+8).**
 >
 > **原库介绍视频被发现被设为隐藏，开始于最晚 2026-12-30 08:11 UTC (16:11 UTC+8).**
-> 
+
+> [!CAUTION]
 > ## NOTICE 1 / 第一项提醒
 >
 > *2026-12-29 16:50+ UTC (12-30 00:50+ UTC+8)*
@@ -34,14 +43,8 @@
 > 据部分人反馈，始于最晚 2026/12/29 08:54 UTC+8 (00:54 UTC), 该项目相关视频的弹幕及评论区已被关闭。
 > 
 > 为防止涉事视频在后续被删除或隐藏，我们将存档涉事视频及其相关信息以保留证据真实存在于此事件。
-> 
-> ---
-> 
-> This fork repository is to archive *TingLu WenKai* (https://github.com/Euphrosina/TingLuWenKai), a typeface controversial with its usage of open source licensing on glyphs appropriating commercial typeface *Tsanger Jinkai* (tentative translation) (https://tsanger.cn/product/38).
->
-> 此派生仓库旨在归档汀鹭文楷 (https://github.com/Euphrosina/TingLuWenKai); 该字体存在争议于试图使用开源许可协议但其字形盗用自商业字体仓耳今楷 (https://tsanger.cn/product/38).
->
-> Original readme text below. / 以下是原介绍文本。
+
+**Original readme text below. / 以下是原介绍文本。**
 
 # 汀鹭文楷 · TingLuWenKai
 

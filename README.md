@@ -1,6 +1,16 @@
 > [!CAUTION]
 >
-> **NOTICE ON / 提醒于 2026-12-29 16:50+ UTC (12-30 00:50+ UTC+8):**
+> ## NOTICE 2 / 第二项提醒
+>
+> *2026-12-30 08:30+ UTC (16:30+ UTC+8)*
+>
+> **Introduction video of original repo found hidden on latest possibly 2026-12-30 08:11 UTC (16:11 UTC+8).**
+>
+> **原库介绍视频被发现被设为隐藏，开始于最晚 2026-12-30 08:11 UTC (16:11 UTC+8).**
+> 
+> ## NOTICE 1 / 第一项提醒
+>
+> *2026-12-29 16:50+ UTC (12-30 00:50+ UTC+8)*
 > 
 > ### **ORIGINAL REPOSITORY DELETED OR HIDDEN.**  
 > ### **原存储库已被删除或隐藏。**

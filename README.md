@@ -8,7 +8,7 @@
 >
 > In this readme text (or the one in the original repo), the LLM characteristics are conspicuously loud, massively dense. Euphrosina—the author of the original repo—in the beginning when facing controversy of this series of fonts, seemed also using LLM contradicting.
 >
-> 该自述文本（或原库的自述文本）LLM 痕迹抢眼而吵闹、浓厚而猛烈、遍地而茂密。原库作者 Euphrosina 面对该系列字体的版权争议时起初的抗辩疑似亦有使用 LLM.
+> 该自述文本（或原库的自述文本）LLM 痕迹抢眼而响亮、浓烈而茂盛。原库作者 Euphrosina 面对该系列字体的版权争议时起初的抗辩疑似亦有使用 LLM.
 
 > [!NOTE]
 >
@@ -32,9 +32,9 @@
 > 
 > 目前而言其貌似不是被下架于 DMCA (美国数字千年版权法)。原存储库页面显示 404 错误。**若有仓库被 DMCA, 其页面将显示 DMCA 通知。** 情况更像是原库作者删除或隐藏之。
 > 
-> Up to last edit here (2026/12/29 18:17 UTC / 12/30 02:17 UTC+8), a DMCA application of Tsanger (仓耳) has not been seen in GitHub's official archiving repo of DMCA applications.
+> Up to last edit here (2027/01/02 UTC+8), a DMCA application of Tsanger (仓耳) has not been seen in GitHub's official archiving repo of DMCA applications.
 > 
-> 截至此处最后编辑 (2026/12/29 18:17 UTC / 12/30 02:17 UTC+8), GitHub 官方 DMCA 申请函存档库 (https://github.com/github/dmca/tree/master/2026/12) 未见有仓耳的 DMCA 申请函。
+> 截至此处最后编辑 (2027/01/02 UTC+8), GitHub 官方 DMCA 申请函存档库 (https://github.com/github/dmca/tree/master) 未见有仓耳的 DMCA 申请函。
 >
 > ---
 > 
